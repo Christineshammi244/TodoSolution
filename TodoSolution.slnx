@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Business/">
+    <Project Path="Business/business.csproj" />
+  </Folder>
+  <Project Path="DataAccess/DataAccess.csproj" />
+  <Project Path="Web/Web.csproj" />
+</Solution>
